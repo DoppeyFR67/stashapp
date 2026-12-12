@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Stash/Stash.csproj" Aliases="app" />
+    <Compile Include="../../Stash/Clipboard/ClipItem.cs" Link="ClipItem.cs" />
+    <Compile Include="../../Stash/Clipboard/HistoryStore.cs" Link="HistoryStore.cs" />
+    <Compile Include="../../Stash/Clipboard/ClipboardWatcher.cs" Link="ClipboardWatcher.cs" />
+    <Compile Include="../../Stash/Clipboard/RawClipboard.cs" Link="RawClipboard.cs" />
+    <Compile Include="../../Stash/Native.cs" Link="Native.cs" />
+    <Compile Include="../../Stash/Capture/IRecorder.cs" Link="IRecorder.cs" />
+    <Compile Include="../../Stash/Gif/GifRecorder.cs" Link="GifRecorder.cs" />
+    <Compile Include="../../Stash/Gif/GifEncoder.cs" Link="GifEncoder.cs" />
+  </ItemGroup>
+</Project>

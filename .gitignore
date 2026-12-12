@@ -1,0 +1,19 @@
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Local IDE state
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Installer build outputs
+installer/publish/
+installer/Output/
+installer/sandbox-test/

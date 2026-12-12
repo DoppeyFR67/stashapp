@@ -1,0 +1,45 @@
+<Window x:Class="Stash.TrayMenu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Stash" Width="276" SizeToContent="Height"
+        WindowStyle="SingleBorderWindow" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        Background="Transparent" FontFamily="{StaticResource UiFont}" Foreground="{StaticResource TextPrimary}"
+        UseLayoutRounding="True">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0" GlassFrameThickness="-1" ResizeBorderThickness="0" CornerRadius="0" UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
+    <Grid x:Name="RootGrid" Background="#1F000000">
+        <StackPanel Margin="5,6,5,5">
+            <StackPanel Orientation="Horizontal" Margin="12,6,12,8">
+                <TextBlock Text="Stash" FontFamily="{StaticResource UiFontDisplay}" FontWeight="SemiBold" FontSize="13"/>
+                <TextBlock x:Name="Summary" Margin="8,1,0,0" FontSize="12" Foreground="{StaticResource TextTertiary}"/>
+            </StackPanel>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE77F;" Click="History_Click">
+                <Grid>
+                    <TextBlock Text="Clipboard history"/>
+                    <TextBlock Text="Win+V" HorizontalAlignment="Right" FontSize="12" Foreground="{StaticResource TextTertiary}"/>
+                </Grid>
+            </Button>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE7A8;" Click="Capture_Click">
+                <Grid>
+                    <TextBlock Text="Capture region"/>
+                    <TextBlock Text="Win+Shift+S" HorizontalAlignment="Right" FontSize="12" Foreground="{StaticResource TextTertiary}"/>
+                </Grid>
+            </Button>
+            <Border Height="1" Background="{StaticResource DividerBrush}" Margin="10,5"/>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE8B7;" Click="Folder_Click" Content="Open captures folder"/>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE74D;" Click="Clear_Click">
+                <TextBlock x:Name="ClearText" Text="Clear clipboard history"/>
+            </Button>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE7E8;" Click="Startup_Click">
+                <Grid>
+                    <TextBlock Text="Start with Windows"/>
+                    <TextBlock x:Name="StartupCheck" Text="&#xE73E;" FontFamily="{StaticResource IconFont}" FontSize="13"
+                               HorizontalAlignment="Right" VerticalAlignment="Center" Foreground="{DynamicResource AccentLightBrush}"/>
+                </Grid>
+            </Button>
+            <Border Height="1" Background="{StaticResource DividerBrush}" Margin="10,5"/>
+            <Button Style="{StaticResource MenuButton}" Tag="&#xE711;" Click="Quit_Click" Content="Quit Stash"/>
+        </StackPanel>
+    </Grid>
+</Window>
