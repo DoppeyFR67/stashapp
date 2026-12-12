@@ -60,3 +60,5 @@ There's a version for you too: **[Stash for macOS](https://github.com/DoppeyFR67
 <br>
 
 <sub>Want to know how it works inside? Read the <a href="docs/NOTES.md">engineering notes</a>.</sub>
+
+<sub>Free to use and change under the <a href="LICENSE">MIT license</a>.</sub>
